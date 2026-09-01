@@ -15,14 +15,14 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * [NOME COMPLETO] - [LOGIN_GITHUB]
 * [NOME COMPLETO] - [LOGIN_GITHUB]
 
-## EQUIPE 2 - (https://github.com/ES2-UFPI/XXXXXX)
-#### Nome da equipe: XXXXXXXXX
-#### Líder: - [NOME COMPLETO] - [LOGIN_GITHUB]
+## EQUIPE 2 - (https://github.com/ES2-UFPI/TermoLOG)
+#### Nome da equipe: TermoLOG
+#### Líder: - Victor Kauan Da Silva Miranda - [victor-kauan-coder](https://github.com/victor-kauan-coder)
 #### Membros:
-* [NOME COMPLETO] - [LOGIN_GITHUB]
-* [NOME COMPLETO] - [LOGIN_GITHUB]
-* [NOME COMPLETO] - [LOGIN_GITHUB]
-* [NOME COMPLETO] - [LOGIN_GITHUB]
+* Victor Kauan Da Silva Miranda - [victor-kauan-coder](https://github.com/victor-kauan-coder)
+* Davi Sousa Soares - [SoaresDavidson](https://github.com/SoaresDavidson)
+* Luanderson Oliveira de Carvalho - [luan-crvlh](https://github.com/luan-crvlh)
+* João Pedro Saleh de Sousa - [AthomicalGD](https://github.com/AthomicalGD)
 
 ## EQUIPE 3 - (https://github.com/ES2-UFPI/XXXXXX)
 #### Nome da equipe: XXXXXXXXX
