@@ -35,7 +35,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 4 - (https://github.com/ES2-UFPI/FitoSfera)
 #### Nome da equipe: FitoSfera
-#### Líder: - [NOME COMPLETO] - [LOGIN_GITHUB]
+#### Líder: - Matheus Carneiro Aguiar - [M4th3us78](https://github.com/M4th3us78)
 #### Membros:
 * Matheus Carneiro Aguiar - [M4th3us78](https://github.com/M4th3us78)
 * Gabriel Araújo Rocha - [Gabriel A.R](https://github.com/Gab-AR)
