@@ -33,8 +33,8 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * [NOME COMPLETO] - [LOGIN_GITHUB]
 * [NOME COMPLETO] - [LOGIN_GITHUB]
 
-## EQUIPE 4 - (https://github.com/ES2-UFPI/XXXXXX)
-#### Nome da equipe: XXXXXXXXX
+## EQUIPE 4 - (https://github.com/ES2-UFPI/FitoSfera)
+#### Nome da equipe: FitoSfera
 #### Líder: - [NOME COMPLETO] - [LOGIN_GITHUB]
 #### Membros:
 * [NOME COMPLETO] - [LOGIN_GITHUB]
