@@ -37,10 +37,10 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 #### Nome da equipe: FitoSfera
 #### Líder: - [NOME COMPLETO] - [LOGIN_GITHUB]
 #### Membros:
-* [NOME COMPLETO] - [LOGIN_GITHUB]
-* [NOME COMPLETO] - [LOGIN_GITHUB]
-* [NOME COMPLETO] - [LOGIN_GITHUB]
-* [NOME COMPLETO] - [LOGIN_GITHUB]
+* Matheus Carneiro Aguiar - [M4th3us78](https://github.com/M4th3us78)
+* Gabriel Araújo Rocha - [Gabriel A.R](https://github.com/Gab-AR)
+* Lucas Vilarinho Martins Camarco - [lucasvilari](https://github.com/lucasvilari)
+* Felipe Gabriel Soares Rodrigues - [Sava8sava](https://github.com/Sava8sava)
 
 ## EQUIPE 5 - (https://github.com/ES2-UFPI/XXXXXX)
 #### Nome da equipe: XXXXXXXXX
