@@ -52,12 +52,11 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * [NOME COMPLETO] - [LOGIN_GITHUB]
 
 
-## EQUIPE 6 - (https://github.com/ES2-UFPI/XXXXXX)
-#### Nome da equipe: XXXXXXXXX
-#### Líder: - [NOME COMPLETO] - [LOGIN_GITHUB]
+## EQUIPE 6 - (https://github.com/ES2-UFPI/UniVendas)
+#### Nome da equipe: UniVenda
+#### Líder: - Antonio Inácio da Silva Neto - [Antonio Inácio da Silva Neto](https://github.com/antonioinaciodev)
 #### Membros:
-* [NOME COMPLETO] - [LOGIN_GITHUB]
-* [NOME COMPLETO] - [LOGIN_GITHUB]
-* [NOME COMPLETO] - [LOGIN_GITHUB]
-* [NOME COMPLETO] - [LOGIN_GITHUB]
+* Maria Eduarda Farias Gomes - [DudaGomes](https://github.com/DudaGomes)
+* Antonio Inácio da Silva Neto - [antonioinaciodev](https://github.com/antonioinaciodev)
+* João Marcelo Barros Cardoso Ventura - [joaozin3661](https://github.com/joaozin3661)
 
