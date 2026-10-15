@@ -43,14 +43,13 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * Felipe Gabriel Soares Rodrigues - [Sava8sava](https://github.com/Sava8sava)
 
 
-## EQUIPE 5 - (https://github.com/ES2-UFPI/XXXXXX)
-#### Nome da equipe: XXXXXXXXX
-#### Líder: - [NOME COMPLETO] - [LOGIN_GITHUB]
+## EQUIPE 5 - (https://github.com/ES2-UFPI/Ouvi.AI)
+#### Nome da equipe: Ouvi.AI
+#### Líder: - Allyson Kawâ Santos da Silva - [Devallyson](https://github.com/Devallyson)
 #### Membros:
-* [NOME COMPLETO] - [LOGIN_GITHUB]
-* [NOME COMPLETO] - [LOGIN_GITHUB]
-* [NOME COMPLETO] - [LOGIN_GITHUB]
-* [NOME COMPLETO] - [LOGIN_GITHUB]
+* Arielly Cristiny Rodrigues dos Santos - [AriellyCris](https://github.com/AriellyCris)
+* Allyson Kawâ Santos da Silva - [Devallyson](https://github.com/Devallyson)
+* Jeovando da Silva Reis Júnior - [JeovandoJr](https://github.com/JeovandoJr)
 
 
 ## EQUIPE 6 - (https://github.com/ES2-UFPI/UniVendas)
