@@ -6,14 +6,14 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 # Times de Desenvolvimento. 
 
-## EQUIPE 1 - (https://github.com/ES2-UFPI/XXXXXX)
-#### Nome da equipe: XXXXXXXXX
-#### Líder: - [NOME COMPLETO] - [LOGIN_GITHUB]
+## EQUIPE 1 - [https://github.com/ES2-UFPI/SinalVital]
+#### Nome da equipe: SinalVital
+#### Líder: - [Otávio C. França] - [otaviofranca]
 #### Membros:
-* [NOME COMPLETO] - [LOGIN_GITHUB]
-* [NOME COMPLETO] - [LOGIN_GITHUB]
-* [NOME COMPLETO] - [LOGIN_GITHUB]
-* [NOME COMPLETO] - [LOGIN_GITHUB]
+* [Otávio da Conceição França] - [https://github.com/otaviofranca]
+* [Lucas Almeida monteiro] - [https://github.com/Almeidalm]
+* [Pablo Carvalho Magalhães] - [https://github.com/pcarvalhomgs]
+* [Arthur Magno Rodrigues Sampaio] - [https://github.com/ArthurMagnoRS]
 
 ## EQUIPE 2 - (https://github.com/ES2-UFPI/TermoLOG)
 #### Nome da equipe: TermoLOG
@@ -42,14 +42,15 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * Lucas Vilarinho Martins Camarco - [lucasvilari](https://github.com/lucasvilari)
 * Felipe Gabriel Soares Rodrigues - [Sava8sava](https://github.com/Sava8sava)
 
-## EQUIPE 5 - [https://github.com/ES2-UFPI/SinalVital]
-#### Nome da equipe: SinalVital
-#### Líder: - [Otávio C. França] - [otaviofranca]
+
+## EQUIPE 5 - (https://github.com/ES2-UFPI/XXXXXX)
+#### Nome da equipe: XXXXXXXXX
+#### Líder: - [NOME COMPLETO] - [LOGIN_GITHUB]
 #### Membros:
-* [Otávio da Conceição França] - [https://github.com/otaviofranca]
-* [Lucas Almeida monteiro] - [https://github.com/Almeidalm]
-* [Pablo Carvalho Magalhães] - [https://github.com/pcarvalhomgs]
-* [Arthur Magno Rodrigues Sampaio] - [https://github.com/ArthurMagnoRS]
+* [NOME COMPLETO] - [LOGIN_GITHUB]
+* [NOME COMPLETO] - [LOGIN_GITHUB]
+* [NOME COMPLETO] - [LOGIN_GITHUB]
+* [NOME COMPLETO] - [LOGIN_GITHUB]
 
 
 ## EQUIPE 6 - (https://github.com/ES2-UFPI/UniVendas)
