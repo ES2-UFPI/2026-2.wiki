@@ -24,14 +24,14 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * Luanderson Oliveira de Carvalho - [luan-crvlh](https://github.com/luan-crvlh)
 * João Pedro Saleh de Sousa - [AthomicalGD](https://github.com/AthomicalGD)
 
-## EQUIPE 3 - (https://github.com/ES2-UFPI/XXXXXX)
-#### Nome da equipe: XXXXXXXXX
-#### Líder: - [NOME COMPLETO] - [LOGIN_GITHUB]
+## EQUIPE 3 - (https://github.com/ES2-UFPI/EsqueceramAI)
+#### Nome da equipe: EsqueceramAI
+#### Líder: - Arthur Rabelo de Carvalho - [arthurabelo](https://github.com/arthurabelo)
 #### Membros:
-* [NOME COMPLETO] - [LOGIN_GITHUB]
-* [NOME COMPLETO] - [LOGIN_GITHUB]
-* [NOME COMPLETO] - [LOGIN_GITHUB]
-* [NOME COMPLETO] - [LOGIN_GITHUB]
+* Arthur Rabelo De Carvalho - [arthurabelo](https://github.com/arthurabelo)
+* Caua Martins Da Silva - [martincaua](https://github.com/martincaua)
+* Kauan Francisco Santos Saraiva - [kauansaraivva](https://github.com/kauansaraivva)
+* Samara Feitosa De Sousa - [SamaraFS-tech](https://github.com/SamaraFS-tech)
 
 ## EQUIPE 4 - (https://github.com/ES2-UFPI/FitoSfera)
 #### Nome da equipe: FitoSfera
