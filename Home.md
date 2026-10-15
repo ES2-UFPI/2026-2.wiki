@@ -10,7 +10,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 #### Nome da equipe: SinalVital
 #### Líder: - [Otávio C. França] - [otaviofranca]
 #### Membros:
-* [Otávio da Conceição França] - [https://github.com/otaviofranca]
+* [Otávio da Conceição França] - (https://github.com/otaviofranca)
 * [Lucas Almeida monteiro] - [https://github.com/Almeidalm]
 * [Pablo Carvalho Magalhães] - [https://github.com/pcarvalhomgs]
 * [Arthur Magno Rodrigues Sampaio] - [https://github.com/ArthurMagnoRS]
