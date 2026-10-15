@@ -11,9 +11,9 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 #### Líder: - [Otávio C. França] - [otaviofranca]
 #### Membros:
 * [Otávio da Conceição França] - (https://github.com/otaviofranca)
-* [Lucas Almeida monteiro] - [https://github.com/Almeidalm]
-* [Pablo Carvalho Magalhães] - [https://github.com/pcarvalhomgs]
-* [Arthur Magno Rodrigues Sampaio] - [https://github.com/ArthurMagnoRS]
+* [Lucas Almeida monteiro] - (https://github.com/Almeidalm)
+* [Pablo Carvalho Magalhães] - (https://github.com/pcarvalhomgs)
+* [Arthur Magno Rodrigues Sampaio] - (https://github.com/ArthurMagnoRS)
 
 ## EQUIPE 2 - (https://github.com/ES2-UFPI/TermoLOG)
 #### Nome da equipe: TermoLOG
