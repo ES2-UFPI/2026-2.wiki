@@ -6,7 +6,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 # Times de Desenvolvimento. 
 
-## EQUIPE 1 - [https://github.com/ES2-UFPI/SinalVital]
+## EQUIPE 1 - (https://github.com/ES2-UFPI/SinalVital)
 #### Nome da equipe: SinalVital
 #### Líder: - [Otávio C. França] - [otaviofranca]
 #### Membros:
