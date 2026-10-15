@@ -42,7 +42,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * Lucas Vilarinho Martins Camarco - [lucasvilari](https://github.com/lucasvilari)
 * Felipe Gabriel Soares Rodrigues - [Sava8sava](https://github.com/Sava8sava)
 
-## EQUIPE 5 - [https://github.com/ES2-UFPI/XXXXXX](https://github.com/ES2-UFPI/SinalVital)
+## EQUIPE 5 - [https://github.com/ES2-UFPI/SinalVital]
 #### Nome da equipe: SinalVital
 #### Líder: - [Otávio C. França] - [otaviofranca]
 #### Membros:
