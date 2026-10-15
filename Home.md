@@ -47,8 +47,8 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 #### Líder: - [Otávio C. França] - [otaviofranca]
 #### Membros:
 * [Otávio da Conceição França] - [https://github.com/otaviofranca]
-* [Lucas Almeida monteiro] - []
-* [Pablo Carvalho Magalhães] - []
+* [Lucas Almeida monteiro] - [https://github.com/Almeidalm]
+* [Pablo Carvalho Magalhães] - [https://github.com/pcarvalhomgs]
 * [Arthur Magno Rodrigues Sampaio] - [https://github.com/ArthurMagnoRS]
 
 
