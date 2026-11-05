@@ -26,7 +26,8 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 3 - (https://github.com/ES2-UFPI/EsqueceramAI)
 #### Nome da equipe: EsqueceramAI
-#### Líder: - Arthur Rabelo de Carvalho - [arthurabelo](https://github.com/arthurabelo)
+#### Líder Sprint 1: - Arthur Rabelo de Carvalho - [arthurabelo](https://github.com/arthurabelo)
+#### Líder Sprint 2: - Caua Martins Da Silva - [martincaua](https://github.com/martincaua)
 #### Membros:
 * Arthur Rabelo De Carvalho - [arthurabelo](https://github.com/arthurabelo)
 * Caua Martins Da Silva - [martincaua](https://github.com/martincaua)
